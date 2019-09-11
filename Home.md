@@ -4,7 +4,3 @@ Hello STIW3054
 1. b  
 1. c  
 1. v  
-1. b  
-2. b  
-2. n  
-2. m  
